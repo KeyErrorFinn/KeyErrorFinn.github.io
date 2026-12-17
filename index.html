@@ -84,11 +84,24 @@
 
       <div class="project-grid">
         <article class="project-card">
+          <a class="project-media" href="https://github.com/KeyErrorFinn/ocarina-journal#see-it-in-action" aria-label="Watch the Ocarina Journal demo">
+            <img src="https://raw.githubusercontent.com/KeyErrorFinn/ocarina-journal/v1.5.4/assets/screenshots/journal.png" alt="Ocarina Journal gameplay timeline with demonstration data" decoding="async">
+          </a>
+          <div class="project-content">
+            <div class="project-meta"><span>Open-source desktop app</span><span>01</span></div>
+            <h3>Ocarina Journal</h3>
+            <p>An unofficial companion for the Longshot PC version of Ocarina of Time. It tracks progress through a read-only game connection and mirrors the journal to a paired phone or tablet. Windows and Linux packages reached <strong>1,250 downloads in under a month</strong>.</p>
+            <ul class="tags" aria-label="Technologies"><li>Rust</li><li>Tauri</li><li>React</li><li>TypeScript</li><li>GitHub Actions</li></ul>
+            <div class="project-links"><a href="https://github.com/KeyErrorFinn/ocarina-journal#see-it-in-action">Watch demo</a><a href="https://github.com/KeyErrorFinn/ocarina-journal">Source repository</a></div>
+          </div>
+        </article>
+
+        <article class="project-card">
           <a class="project-media" href="https://git.finnley.co.uk/online-elgato-streamdeck-editor/" aria-label="Try the Online Stream Deck Editor">
             <img src="assets/projects/stream-deck-editor.jpg?v=2" alt="A Stream Deck profile open in the browser-based editor" loading="lazy" decoding="async">
           </a>
           <div class="project-content">
-            <div class="project-meta"><span>Browser application</span><span>01</span></div>
+            <div class="project-meta"><span>Browser application</span><span>02</span></div>
             <h3>Online Stream Deck Editor</h3>
             <p>Inspect, edit, and export Stream Deck profiles without a physical device. Handles archive extraction, nested folders, grid sizes, plugin actions, and local workspace persistence entirely in the browser.</p>
             <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Archives</li></ul>
@@ -101,7 +114,7 @@
             <img src="assets/projects/screenshot-cropper.png?v=2" alt="The RPUK Screenshot Cropper displaying a batch of incoming screenshots" loading="lazy" decoding="async">
           </a>
           <div class="project-content">
-            <div class="project-meta"><span>Desktop application</span><span>02</span></div>
+            <div class="project-meta"><span>Desktop application</span><span>03</span></div>
             <h3>RPUK Screenshot Cropper</h3>
             <p>Review, crop, and organise large screenshot batches. Image work stays behind a context-isolated Electron bridge, while cached metadata and lightweight thumbnails keep large folders responsive.</p>
             <ul class="tags" aria-label="Technologies"><li>Electron</li><li>React</li><li>Sharp</li><li>Playwright</li></ul>
@@ -114,7 +127,7 @@
             <img src="assets/projects/ranger-bills.jpg?v=2" alt="The Park Ranger Bills Helper showing parsed weekly billing information" loading="lazy" decoding="async">
           </a>
           <div class="project-content">
-            <div class="project-meta"><span>Workflow automation</span><span>03</span></div>
+            <div class="project-meta"><span>Workflow automation</span><span>04</span></div>
             <h3>Park Ranger Bills Helper</h3>
             <p>Transforms game logs and spreadsheet rows into weekly bills, contact lists, and ready-to-review messages. Deterministic parsing replaced a long and error-prone manual process.</p>
             <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Sass</li></ul>
@@ -122,27 +135,6 @@
           </div>
         </article>
 
-        <article class="project-card">
-          <a class="project-media code-preview" href="https://github.com/KeyErrorFinn/how-to-fish-quicksell-mod">
-            <span class="sr-only">How to QuickSell source repository. </span>
-            <div class="code-tab"><span>QuickSellPlugin.cs</span><span>C#</span></div>
-            <pre aria-hidden="true"><code><span class="syntax-keyword">foreach</span> (<span class="syntax-keyword">var</span> item <span class="syntax-keyword">in</span> inventory)
-{
-  <span class="syntax-keyword">if</span> (item.IsQuestItem) <span class="syntax-keyword">continue</span>;
-  eligibleItems.Add(item);
-}
-
-<span class="syntax-comment">// Submit each item once</span>
-Sell(eligibleItems.Distinct());</code></pre>
-          </a>
-          <div class="project-content">
-            <div class="project-meta"><span>Unity mod</span><span>04</span></div>
-            <h3>How to QuickSell</h3>
-            <p>A BepInEx mod that gathers eligible items from several inventory sources, protects quest items, and prevents duplicate submissions to the game's existing trader system.</p>
-            <ul class="tags" aria-label="Technologies"><li>C#</li><li>.NET</li><li>BepInEx</li><li>Harmony</li><li>Unity</li></ul>
-            <div class="project-links"><a href="https://github.com/KeyErrorFinn/how-to-fish-quicksell-mod">Source repository</a></div>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -176,6 +168,7 @@ Sell(eligibleItems.Distinct());</code></pre>
     <section class="section compact-section" aria-labelledby="more-title">
       <div class="section-header"><div><p class="section-index">03 / More repositories</p><h2 id="more-title">Other work</h2></div></div>
       <div class="repo-list">
+        <a href="https://github.com/KeyErrorFinn/how-to-fish-quicksell-mod"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>How to QuickSell</strong><small>Unity mod for selling eligible inventory items</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
         <a href="https://github.com/KeyErrorFinn/how-to-fish-karambit-mod"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>How to Karambit</strong><small>Unity asset replacement and configuration</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
         <a href="https://github.com/KeyErrorFinn/rpuk-me-command-visualiser"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>ME Command Visualiser</strong><small>Interactive interface prototyping</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
         <a href="https://github.com/KeyErrorFinn/mthree-order-book-project"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>Order Book</strong><small>Collaborative Python and database project</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
