@@ -56,7 +56,7 @@ const token = process.env.GITHUB_TOKEN;
 try {
   const live = await Promise.all(
     withGitHub(projects).map(
-      async ({ id, github }) => [id, await fetchRepoStats(github, token ? { Authorization: `Bearer ${token}` } : {})] as const,
+      async (project) => [project.id, await fetchRepoStats(project, token ? { Authorization: `Bearer ${token}` } : {})] as const,
     ),
   );
   stats = Object.fromEntries(live);

@@ -17,7 +17,7 @@ export function fileMatcher(patterns: string[]) {
   return (name: string) => tests.some((test) => test.test(name));
 }
 
-export function summarise(releases: Release[], stars: number, patterns: string[] = []): RepoStats {
+export function summarise(releases: Release[], stars: number | undefined, patterns: string[] = []): RepoStats {
   const published = releases.filter((release) => !release.draft);
   const counts = fileMatcher(patterns);
   const newest = published.filter((release) => !release.prerelease).sort((a, b) => b.published_at.localeCompare(a.published_at))[0];
@@ -44,7 +44,10 @@ async function get<T>(path: string, headers: Record<string, string>): Promise<T>
 }
 
 /** Used by the visitor's browser and by the build, so both count the same way. */
-export async function fetchRepoStats(source: GitHubSource, headers: Record<string, string> = {}): Promise<RepoStats> {
+export async function fetchRepoStats(
+  { github: source, stats = [] }: Project & { github: GitHubSource },
+  headers: Record<string, string> = {},
+): Promise<RepoStats> {
   const allReleases = async () => {
     const releases: Release[] = [];
     for (let page = 1; ; page++) {
@@ -53,8 +56,12 @@ export async function fetchRepoStats(source: GitHubSource, headers: Record<strin
       if (batch.length < 100) return releases;
     }
   };
-  const [releases, repo] = await Promise.all([allReleases(), get<{ stargazers_count: number }>(source.repo, headers)]);
-  return summarise(releases, repo.stargazers_count, source.downloads);
+  const showsStars = stats.some((stat) => "github" in stat && stat.github === "stars");
+  const [releases, repo] = await Promise.all([
+    allReleases(),
+    showsStars ? get<{ stargazers_count: number }>(source.repo, headers) : undefined,
+  ]);
+  return summarise(releases, repo?.stargazers_count, source.downloads);
 }
 
 export const withGitHub = (projects: Project[]) =>

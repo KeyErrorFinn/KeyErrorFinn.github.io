@@ -36,7 +36,8 @@ export interface Project {
 
 export interface RepoStats {
   downloads: number;
-  stars: number;
+  /** Only read for projects that show it, to keep requests down. */
+  stars?: number;
   releases: number;
   latest: { version: string; date: string; url: string } | null;
 }

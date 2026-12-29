@@ -15,6 +15,14 @@ function readCache(): { time: number; stats: StatsById } | null {
   }
 }
 
+function writeCache(stats: StatsById) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify({ time: Date.now(), stats }));
+  } catch {
+    // Storage can be turned off. The numbers still show, they just aren't kept.
+  }
+}
+
 /** Starts with the numbers from the build, then swaps in live ones from GitHub. */
 export function useStats() {
   const [stats, setStats] = useState(builtStats);
@@ -27,18 +35,13 @@ export function useStats() {
       return;
     }
     const sources = withGitHub(projects);
-    Promise.allSettled(sources.map((project) => fetchRepoStats(project.github))).then((results) => {
+    Promise.allSettled(sources.map((project) => fetchRepoStats(project))).then((results) => {
       const live: StatsById = {};
       results.forEach((result, i) => {
         if (result.status === "fulfilled") live[sources[i]!.id] = result.value;
       });
-      if (Object.keys(live).length === sources.length) {
-        try {
-          localStorage.setItem(KEY, JSON.stringify({ time: Date.now(), stats: live }));
-        } catch {
-          // Storage can be turned off. The numbers still show, they just aren't kept.
-        }
-      }
+      // Also kept when GitHub refuses, so the next page doesn't ask again straight away.
+      writeCache(live);
       if (active) setStats({ ...builtStats, ...live });
     });
     return () => {

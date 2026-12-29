@@ -57,6 +57,7 @@ describe("stats on the page", () => {
     expect(statValue({ github: "downloads", label: "" }, "x", { x: repo(1542) })).toBe("1,500+");
     expect(statValue({ github: "stars", label: "" }, "x", { x: repo(1542) })).toBe("48");
     expect(statValue({ github: "stars", label: "" }, "x", {})).toBeNull();
+    expect(statValue({ github: "stars", label: "" }, "x", { x: { ...repo(1), stars: undefined } })).toBeNull();
   });
 
   it("keeps 'more than' true at an exact hundred", () => {

@@ -13,8 +13,9 @@ export function roundedDown(value: number) {
 export function statValue(stat: Stat, projectId: string, stats: StatsById) {
   if ("value" in stat) return stat.value;
   const repo = stats[projectId];
-  if (!repo) return null;
-  return stat.github === "downloads" ? roundedDown(repo.downloads) : number(repo[stat.github]);
+  const count = repo?.[stat.github];
+  if (count === undefined) return null;
+  return stat.github === "downloads" ? roundedDown(count) : number(count);
 }
 
 /** Fills in {downloads}. The sentence says "more than", so an exact hundred steps down one. */
