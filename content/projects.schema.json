@@ -51,6 +51,7 @@
         },
         "featured": { "type": "boolean", "description": "Gives the project a full-width row on the compact page." },
         "inDevelopment": { "type": "boolean" },
+        "private": { "type": "boolean", "description": "Adds a Private badge. Its note is privateNote in site.json." },
         "github": {
           "type": "object",
           "description": "A public repository to read numbers from.",

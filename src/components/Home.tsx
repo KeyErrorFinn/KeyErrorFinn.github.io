@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type PointerEvent, type TouchEvent } from "react";
 import { projects, site } from "../lib/content.ts";
 import { useStats } from "../lib/useStats.ts";
-import { AboutText, Buttons, Highlights, Icon, Intro, LatestRelease, Skills, Stats, Tools, colours } from "./common.tsx";
+import { AboutText, Buttons, Highlights, Icon, Intro, LatestRelease, PrivateBadge, Skills, Stats, Tools, colours } from "./common.tsx";
 import { Lightbox, type Enlarged } from "./Lightbox.tsx";
 import { Media } from "./Media.tsx";
 
@@ -198,7 +198,10 @@ export function Home() {
               {projects.map((project, i) => (
                 <article key={project.id} className="panel" style={colours(project)} hidden={i !== index}>
                   <div className="text">
-                    <h2>{project.name}</h2>
+                    <div className="title">
+                      <h2>{project.name}</h2>
+                      <PrivateBadge project={project} />
+                    </div>
                     <p className="meta">
                       <span>{project.kind}</span>
                       <span>{project.platforms.join(", ")}</span>

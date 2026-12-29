@@ -2,7 +2,7 @@ import { useState } from "react";
 import { projectImage, projects, site, sizeOf } from "../lib/content.ts";
 import type { Project } from "../lib/types.ts";
 import { useStats } from "../lib/useStats.ts";
-import { AboutText, Buttons, Highlights, Icon, Intro, Skills, Stats, Tech, Tools, colours } from "./common.tsx";
+import { AboutText, Buttons, Highlights, Icon, Intro, PrivateBadge, Skills, Stats, Tech, Tools, colours } from "./common.tsx";
 import { Lightbox, type Enlarged } from "./Lightbox.tsx";
 import { Media, type Enlarge } from "./Media.tsx";
 
@@ -15,10 +15,13 @@ function Tile({ project, enlarge }: { project: Project; enlarge: Enlarge }) {
   return (
     <article className="card tile" id={project.id} style={colours(project)}>
       <div className="text">
-        <h3>
-          <Icon src={project.icon} size={46} />
-          {project.name}
-        </h3>
+        <div className="title">
+          <h3>
+            <Icon src={project.icon} size={46} />
+            {project.name}
+          </h3>
+          <PrivateBadge project={project} />
+        </div>
         <p>
           <strong>{project.summary}</strong> {project.description}
         </p>
@@ -82,10 +85,13 @@ export function Compact() {
           {featured.map((project) => (
             <article key={project.id} className="card row" id={project.id} style={colours(project)}>
               <div className="text">
-                <h3>
-                  <Icon src={project.icon} size={54} />
-                  {project.name}
-                </h3>
+                <div className="title">
+                  <h3>
+                    <Icon src={project.icon} size={54} />
+                    {project.name}
+                  </h3>
+                  <PrivateBadge project={project} />
+                </div>
                 <p>{project.description}</p>
                 <Stats project={project} stats={stats} />
                 <Tech project={project} />

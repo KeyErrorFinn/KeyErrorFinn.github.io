@@ -24,6 +24,7 @@ export interface Project {
   colors: { background: string; accent: string };
   featured?: boolean;
   inDevelopment?: boolean;
+  private?: boolean;
   github?: GitHubSource;
   stats?: Stat[];
   highlights?: { title: string; text: string }[];

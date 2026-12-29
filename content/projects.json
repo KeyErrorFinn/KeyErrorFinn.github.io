@@ -355,6 +355,7 @@
         "accent": "#7fbcff"
       },
       "inDevelopment": true,
+      "private": true,
       "stats": [
         {
           "value": "1–2 s",
@@ -389,6 +390,7 @@
         "accent": "#ff9a8c"
       },
       "inDevelopment": true,
+      "private": true,
       "stats": [],
       "highlights": [
         {

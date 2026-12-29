@@ -51,6 +51,7 @@ The rest are optional:
 | `tech`, `links`                      | Technology names and buttons. The first link is the main button.                                                |
 | `featured`                           | Gives it a full-width row on the compact page.                                                                  |
 | `inDevelopment`                      | Marks it as unfinished.                                                                                         |
+| `private`                            | Adds a Private badge by the title. Its note is `privateNote` in `content/site.json`.                            |
 | `shortName`, `compactImage`, `quote` | A shorter label, a closer crop for the compact page, and a speech bubble beside the icon.                       |
 
 A written stat and a GitHub one can sit side by side:

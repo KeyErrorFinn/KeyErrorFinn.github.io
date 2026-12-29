@@ -10,6 +10,28 @@ export function Icon({ src, size }: { src: string; size: number }) {
   return <img className="icon" src={`/assets/icons/${src}`} width={size} height={size} alt="" />;
 }
 
+/** Sits beside the title. The note opens on hover, keyboard focus or tap. */
+export function PrivateBadge({ project }: { project: Project }) {
+  if (!project.private) return null;
+  const note = `${project.id}-private`;
+  return (
+    <button
+      type="button"
+      className="private"
+      aria-describedby={note}
+      onKeyDown={(event) => event.key === "Escape" && event.currentTarget.blur()}
+    >
+      <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="currentColor">
+        <path d="M12 2a5 5 0 0 0-5 5v3H6.5A2.5 2.5 0 0 0 4 12.5v7A2.5 2.5 0 0 0 6.5 22h11a2.5 2.5 0 0 0 2.5-2.5v-7a2.5 2.5 0 0 0-2.5-2.5H17V7a5 5 0 0 0-5-5Zm-2.8 5a2.8 2.8 0 0 1 5.6 0v3H9.2Z" />
+      </svg>
+      Private
+      <span className="private-note" role="tooltip" id={note}>
+        {site.privateNote}
+      </span>
+    </button>
+  );
+}
+
 export function Stats({ project, stats }: { project: Project; stats: StatsById }) {
   const shown = (project.stats ?? []).flatMap((stat) => {
     const value = statValue(stat, project.id, stats);
