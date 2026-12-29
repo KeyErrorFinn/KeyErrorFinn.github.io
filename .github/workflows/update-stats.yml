@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: update-stats
@@ -32,7 +31,3 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Update project numbers from GitHub"
           git push
-          # A push made by a workflow doesn't rebuild the site by itself.
-          gh api -X POST "repos/${{ github.repository }}/pages/builds"
-        env:
-          GH_TOKEN: ${{ github.token }}
