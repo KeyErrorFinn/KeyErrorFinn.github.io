@@ -15,14 +15,16 @@ export function Home() {
   const [backwards, setBackwards] = useState(false);
   const [enlarged, setEnlarged] = useState<Enlarged | null>(null);
 
-  // Switching by itself: on until the visitor picks something, and on hold while they're busy.
-  const [canPlay, setCanPlay] = useState(false);
-  const [playing, setPlaying] = useState(false);
+  // Switching by itself: on until the visitor picks something. The countdown stops while the projects
+  // are out of sight, and once it's full it waits for a visitor who is busy with the current one.
+  const [playing, setPlaying] = useState(true);
+  const [due, setDue] = useState(false);
   const [away, setAway] = useState(false);
   const [busy, setBusy] = useState(false);
   const [focused, setFocused] = useState(false);
   const busyTimer = useRef<ReturnType<typeof setTimeout>>(undefined);
-  const onHold = away || busy || focused || enlarged !== null;
+  const stopped = away || enlarged !== null;
+  const waiting = stopped || busy || focused;
 
   const picker = useRef<HTMLDivElement>(null);
   const hero = useRef<HTMLDivElement>(null);
@@ -32,6 +34,7 @@ export function Home() {
   const pick = useCallback(
     (next: number, options: { focus?: boolean } = {}) => {
       setPlaying(false);
+      setDue(false);
       setBackwards(wrap(next) < index);
       setIndex(wrap(next));
       history.replaceState(null, "", `#${projects[wrap(next)]!.id}`);
@@ -45,12 +48,12 @@ export function Home() {
       const linked = fromHash();
       if (linked < 0) return false;
       setPlaying(false);
+      setDue(false);
       setIndex(linked);
       return true;
     };
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    setCanPlay(!calm);
-    if (!openLinked()) setPlaying(!calm);
+    if (!openLinked() && calm) setPlaying(false);
     addEventListener("hashchange", openLinked);
     return () => removeEventListener("hashchange", openLinked);
   }, []);
@@ -84,6 +87,13 @@ export function Home() {
     addEventListener("keydown", onKey);
     return () => removeEventListener("keydown", onKey);
   }, [index, pick]);
+
+  useEffect(() => {
+    if (!due || waiting) return;
+    setDue(false);
+    setBackwards(false);
+    setIndex(wrap(index + 1));
+  }, [due, waiting, index]);
 
   // Keeps the chosen icon in view when the row is too long for the screen.
   useEffect(() => {
@@ -143,38 +153,34 @@ export function Home() {
                     {i === index && playing && (
                       <span className="progress">
                         <span
-                          style={{ animationDuration: `${site.secondsPerProject}s`, animationPlayState: onHold ? "paused" : "running" }}
-                          onAnimationEnd={() => {
-                            setBackwards(false);
-                            setIndex(wrap(index + 1));
-                          }}
+                          style={{ animationDuration: `${site.secondsPerProject}s`, animationPlayState: stopped ? "paused" : "running" }}
+                          onAnimationEnd={() => setDue(true)}
                         />
                       </span>
                     )}
                   </button>
                 ))}
               </div>
-              <div className="controls">
-                <button type="button" className="round" aria-label="Previous project" onClick={() => pick(index - 1)}>
-                  ←
-                </button>
-                {canPlay && (
-                  <button
-                    type="button"
-                    className="round"
-                    aria-label={playing ? "Stop switching projects automatically" : "Switch projects automatically"}
-                    title={playing ? "Stop automatic switching" : "Switch automatically"}
-                    onClick={() => setPlaying(!playing)}
-                  >
-                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
-                      {playing ? <path d="M6 5h4v14H6zM14 5h4v14h-4z" /> : <path d="M8 5v14l11-7z" />}
-                    </svg>
-                  </button>
-                )}
-                <button type="button" className="round" aria-label="Next project" onClick={() => pick(index + 1)}>
-                  →
-                </button>
-              </div>
+              <button
+                type="button"
+                className="autoplay"
+                aria-label={playing ? "Pause automatic switching" : "Play projects automatically"}
+                onClick={() => {
+                  setDue(false);
+                  setPlaying(!playing);
+                }}
+              >
+                <span className="autoplay-icon">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                    {playing ? (
+                      <path d="M8.5 5A1.5 1.5 0 0 1 10 6.5v11a1.5 1.5 0 0 1-3 0v-11A1.5 1.5 0 0 1 8.5 5Zm7 0A1.5 1.5 0 0 1 17 6.5v11a1.5 1.5 0 0 1-3 0v-11A1.5 1.5 0 0 1 15.5 5Z" />
+                    ) : (
+                      <path d="M8 6.3v11.4a1.2 1.2 0 0 0 1.83 1.02l9.2-5.7a1.2 1.2 0 0 0 0-2.04l-9.2-5.7A1.2 1.2 0 0 0 8 6.3Z" />
+                    )}
+                  </svg>
+                </span>
+                {playing ? "Pause" : "Play"}
+              </button>
             </div>
 
             <div
