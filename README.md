@@ -34,6 +34,7 @@ GitHub Pages serves the two HTML pages directly from the configured publishing b
 
 - `index.html`, the home page, with its styles and script.
 - `compact/index.html`, the one-page version.
+- `.github/`, the daily job that updates the project numbers.
 - `assets/projects/`, project screenshots and the Crosswire walkthrough.
 - `assets/icons/`, project icons.
 - `assets/fonts/`, Onest, Inter and JetBrains Mono, under the SIL Open Font License.
@@ -43,6 +44,6 @@ GitHub Pages serves the two HTML pages directly from the configured publishing b
 
 ## Updating the portfolio
 
-When adding a featured project, keep its summary focused on the problem, implementation, and result. Link to a detailed repository README rather than duplicating setup instructions here. Download and star counts are written into both pages by hand, so update them and the date in each footer together.
+When adding a featured project, keep its summary focused on the problem, implementation, and result. Link to a detailed repository README rather than duplicating setup instructions here. Download, star and release counts update themselves. A daily GitHub Actions workflow runs `.github/scripts/update-stats.mjs`, which reads the public repositories and fills in every element with a `data-stat` attribute. Run **Update project numbers** from the Actions tab to refresh them straight away.
 
 No project-level licence is currently included.

@@ -116,20 +116,15 @@
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        gap: 6px 26px;
-        padding-block: 18px;
+        gap: 6px 16px;
+        padding-block: 16px;
         font-weight: 600;
       }
       .av {
-        display: grid;
-        place-items: center;
-        width: 46px;
-        height: 46px;
+        width: 56px;
+        height: 56px;
         border-radius: 50%;
-        background: #fff;
-        color: #14181d;
-        font-weight: 800;
-        font-size: 1.3rem;
+        box-shadow: 0 0 0 2px #fff;
       }
       .who strong {
         display: block;
@@ -579,7 +574,7 @@
     <main>
       <div class="home">
         <header class="w">
-          <span class="av" aria-hidden="true">F</span>
+          <img class="av" src="assets/finnley.webp" width="56" height="56" alt="" />
           <h1 class="who" style="font-size: 1rem"><strong>Finnley</strong><span>Software and AI engineer, London</span></h1>
           <nav>
             <a href="#about">About</a><a href="https://github.com/KeyErrorFinn">GitHub</a
@@ -646,16 +641,16 @@
               </p>
               <dl class="figs">
                 <div>
-                  <dd>1,500+</dd>
+                  <dd data-stat="ocarina.downloads">1,500</dd>
                   <dt>package downloads</dt>
                 </div>
                 <div>
-                  <dd>48</dd>
+                  <dd data-stat="ocarina.stars">48</dd>
                   <dt>GitHub stars</dt>
                 </div>
                 <div>
-                  <dd>15</dd>
-                  <dt>releases in five weeks</dt>
+                  <dd data-stat="ocarina.releases">15</dd>
+                  <dt>releases</dt>
                 </div>
               </dl>
               <div class="btns">
@@ -700,7 +695,7 @@
               </p>
               <dl class="figs">
                 <div>
-                  <dd>106</dd>
+                  <dd data-stat="crosswire.downloads">106</dd>
                   <dt>app downloads</dt>
                 </div>
                 <div>
@@ -819,6 +814,12 @@
                 Built on the open-source CleanYourTV launcher, with its own settings, night mode and seasonal themes. It’s listed in the CleanYourTV
                 showcase.
               </p>
+              <dl class="figs">
+                <div>
+                  <dd data-stat="magcubic.downloads">72</dd>
+                  <dt>launcher downloads</dt>
+                </div>
+              </dl>
               <div class="btns">
                 <a class="btn first" href="https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher">Source code</a
                 ><a class="btn" href="https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher/releases">Downloads</a>
@@ -925,8 +926,8 @@
         <section id="about">
           <h2>About me</h2>
           <p>
-            I build full-stack apps, developer tools and desktop software. My two newest open-source apps have been downloaded more than 1,600 times
-            since late November.
+            I build full-stack apps, developer tools and desktop software. My two newest open-source apps have been downloaded more than
+            <span data-stat="newest.downloads">1,600</span> times since late November.
           </p>
           <p>
             By day I’m a Software &amp; AI Engineer. I build web applications that use AI, make tools for other developers, and sort out deployment
@@ -996,8 +997,7 @@
       </div>
     </main>
     <footer class="w">
-      Download and star counts come from GitHub, 29 December 2026, and include updates and repeat downloads. Ocarina Journal is not affiliated with
-      Nintendo.
+      Download and star counts update daily from GitHub, and include updates and repeat downloads. Ocarina Journal is not affiliated with Nintendo.
     </footer>
     <script>
       {
