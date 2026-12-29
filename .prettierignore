@@ -1,0 +1,5 @@
+dist
+.server
+public
+package-lock.json
+src/generated.json

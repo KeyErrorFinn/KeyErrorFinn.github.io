@@ -1,0 +1,73 @@
+{
+  "name": "Finnley",
+  "role": "Software and AI engineer",
+  "location": "London",
+  "availability": "Open to new roles",
+  "headline": "Software & AI Engineer who builds useful products.",
+  "intro": "I build full-stack apps, developer tools and desktop software. My two newest open-source apps have been downloaded more than {downloads} times since late November.",
+  "downloadsFrom": ["ocarina-journal", "crosswire"],
+  "about": [
+    "By day I’m a Software & AI Engineer. I build web applications that use AI, make tools for other developers, and sort out deployment and configuration problems across Azure and GitLab CI.",
+    "My own projects turn repetitive or awkward problems into focused software. I learn unfamiliar systems by checking how they really behave, and I write down what has and hasn’t been tested."
+  ],
+  "openTo": "I’m open to permanent software, full-stack, AI and automation roles, in London or hybrid.",
+  "links": {
+    "github": "https://github.com/KeyErrorFinn",
+    "linkedin": "https://www.linkedin.com/in/finnley-hayward/"
+  },
+  "secondsPerProject": 12,
+  "compactCollage": ["crosswire-pc.webp", "ocarina-journal.webp", "stream-deck-zoom.webp"],
+  "skills": [
+    {
+      "name": "Languages",
+      "items": ["Python", "TypeScript", "JavaScript", "Rust", "SQL", "C#"]
+    },
+    {
+      "name": "Web",
+      "items": ["React", "FastAPI", "Vite", "REST APIs", "WebSockets"]
+    },
+    {
+      "name": "AI",
+      "items": ["Azure OpenAI", "Prompt engineering", "Model evaluation"]
+    },
+    {
+      "name": "Desktop and mobile",
+      "items": ["Tauri", "Electron", "Android", "SQLite"]
+    },
+    {
+      "name": "Cloud and delivery",
+      "items": ["Azure", "AWS Lambda", "DynamoDB", "GitLab CI", "GitHub Actions"]
+    },
+    {
+      "name": "Testing",
+      "items": ["pytest", "Playwright", "Vitest"]
+    }
+  ],
+  "tools": [
+    {
+      "name": "How to QuickSell",
+      "icon": "quicksell.webp",
+      "description": "A Unity mod that sells eligible items and protects quest items",
+      "url": "https://github.com/KeyErrorFinn/how-to-fish-quicksell-mod"
+    },
+    {
+      "name": "How to Karambit",
+      "icon": "karambit.webp",
+      "description": "A Unity mod with a new model, skins and custom controls",
+      "url": "https://github.com/KeyErrorFinn/how-to-fish-karambit-mod"
+    },
+    {
+      "name": "ME Command Visualiser",
+      "icon": "me-visualiser.webp",
+      "description": "Compose and preview formatted in-game text",
+      "url": "https://github.com/KeyErrorFinn/rpuk-me-command-visualiser"
+    },
+    {
+      "name": "Aldi Schedule to Google Calendar",
+      "icon": "aldi-calendar.webp",
+      "description": "Reads shift screenshots and adds them to a calendar",
+      "url": "https://github.com/KeyErrorFinn/aldi-schedule-to-google-calendar"
+    }
+  ],
+  "footnote": "Download and star counts come live from GitHub, and include updates and repeat downloads. Ocarina Journal is not affiliated with Nintendo."
+}

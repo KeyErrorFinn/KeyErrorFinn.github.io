@@ -1,0 +1,404 @@
+{
+  "$schema": "./projects.schema.json",
+  "projects": [
+    {
+      "id": "ocarina-journal",
+      "name": "Ocarina Journal",
+      "icon": "ocarina-journal.webp",
+      "kind": "Desktop companion app",
+      "platforms": ["Windows", "Linux"],
+      "summary": "A companion app that follows your Ocarina of Time playthrough live, on your PC and your phone.",
+      "description": "An unofficial companion app for the Longshot PC version of Ocarina of Time. It follows your save and your live game, and shows the same journal on a phone or tablet beside you.",
+      "colors": {
+        "background": "#0f3a29",
+        "accent": "#f0bd55"
+      },
+      "featured": true,
+      "github": {
+        "repo": "KeyErrorFinn/ocarina-journal",
+        "downloads": ["*.exe", "*.deb", "*.rpm", "*.AppImage"]
+      },
+      "stats": [
+        {
+          "github": "downloads",
+          "label": "package downloads"
+        },
+        {
+          "github": "stars",
+          "label": "GitHub stars"
+        },
+        {
+          "github": "releases",
+          "label": "releases"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "It can’t change your game",
+          "text": "The game connection’s protocol has no write commands, and save files are only ever read."
+        },
+        {
+          "title": "Phones have to earn access",
+          "text": "Pairing takes a QR code and a 4-digit code, with rate-limited attempts. Until then a device gets the pairing page and nothing else."
+        },
+        {
+          "title": "Fixed when players needed it",
+          "text": "A game update broke live tracking. I shipped a fix in v1.5.2, and the player who reported it confirmed it worked."
+        }
+      ],
+      "tech": ["Rust", "Tauri", "React", "TypeScript", "GitHub Actions"],
+      "links": [
+        {
+          "label": "Watch the demo",
+          "url": "https://github.com/KeyErrorFinn/ocarina-journal#see-it-in-action"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/KeyErrorFinn/ocarina-journal"
+        }
+      ],
+      "images": [
+        {
+          "src": "ocarina-journal.webp",
+          "alt": "Today’s Journal, a timeline of the day’s play"
+        },
+        {
+          "src": "ocarina-home.webp",
+          "alt": "The home screen, with twelve illustrated tiles"
+        },
+        {
+          "src": "ocarina-journey.webp",
+          "alt": "My Journey, showing medals and progress"
+        }
+      ]
+    },
+    {
+      "id": "crosswire",
+      "name": "Crosswire",
+      "icon": "crosswire.webp",
+      "kind": "Real-time audio and video",
+      "platforms": ["Windows", "Android"],
+      "summary": "Use one microphone, webcam and headset on all your PCs, over your own network.",
+      "description": "One microphone, webcam and headset for all your PCs. Leave them plugged into one machine and use them on a second PC, inside a virtual machine, or swap in an Android phone.",
+      "colors": {
+        "background": "#4c260b",
+        "accent": "#ff9f55"
+      },
+      "featured": true,
+      "github": {
+        "repo": "KeyErrorFinn/crosswire",
+        "downloads": ["*.exe", "*.apk"]
+      },
+      "stats": [
+        {
+          "github": "downloads",
+          "label": "app downloads"
+        },
+        {
+          "value": "3",
+          "label": "streams over one pairing"
+        },
+        {
+          "value": "0",
+          "label": "cloud servers involved"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Paired by PIN, then encrypted",
+          "text": "Both PCs prove they know a 6-digit PIN through a SPAKE2 key exchange. Five wrong guesses lock the listener."
+        },
+        {
+          "title": "Adjusts to a bad network",
+          "text": "The webcam’s bit rate steps down when packets are lost and climbs back as the connection recovers."
+        },
+        {
+          "title": "Reconnects by itself",
+          "text": "If the network drops or a PC sleeps, the app redials for about two minutes. Unplugged devices are retried too."
+        }
+      ],
+      "tech": ["Rust", "Tauri", "WebRTC", "Media Foundation", "Kotlin"],
+      "links": [
+        {
+          "label": "Visit the website",
+          "url": "https://kef-crosswire.com/"
+        },
+        {
+          "label": "Walkthrough",
+          "url": "/assets/projects/crosswire-walkthrough.mp4"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/KeyErrorFinn/crosswire"
+        }
+      ],
+      "images": [
+        {
+          "src": "crosswire-pc.webp",
+          "alt": "Crosswire receiving sound, a microphone and a webcam from another PC (simulated session)"
+        },
+        {
+          "src": "crosswire-phone.webp",
+          "alt": "The Android app sending its camera (simulated session)"
+        }
+      ]
+    },
+    {
+      "id": "ranger-bills",
+      "name": "Park Ranger Bills Helper",
+      "shortName": "Ranger Bills",
+      "icon": "ranger-bills.webp",
+      "kind": "Workflow automation",
+      "platforms": ["Web"],
+      "summary": "Cut a four-hour billing job to about ten minutes.",
+      "description": "Turns pasted game logs into weekly bills, spreadsheet rows and ready-to-send messages. Ten people have used it, for around 100 people’s bills at a time.",
+      "colors": {
+        "background": "#26401a",
+        "accent": "#b9d873"
+      },
+      "stats": [
+        {
+          "value": "4 h → 10 min",
+          "label": "for a typical billing run"
+        },
+        {
+          "value": "10",
+          "label": "people have used it"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Same input, same bill",
+          "text": "Parsing follows fixed rules, so the same logs always give the same totals."
+        },
+        {
+          "title": "Nothing leaves the browser",
+          "text": "Logs and contacts are processed on the page, with no server behind it."
+        }
+      ],
+      "tech": ["React", "TypeScript", "Vite", "Sass"],
+      "links": [
+        {
+          "label": "Open the app",
+          "url": "/rpuk-park-ranger-bills/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/KeyErrorFinn/rpuk-park-ranger-bills"
+        }
+      ],
+      "images": [
+        {
+          "src": "ranger-bills.webp",
+          "alt": "The Bills Helper with sample logs and a bill list"
+        }
+      ],
+      "compactImage": {
+        "src": "ranger-bills-zoom.webp",
+        "alt": "The Bills Helper with sample logs and a bill list"
+      }
+    },
+    {
+      "id": "stream-deck-editor",
+      "name": "Online Stream Deck Editor",
+      "shortName": "Stream Deck Editor",
+      "icon": "stream-deck-editor.webp",
+      "kind": "Browser app",
+      "platforms": ["Web"],
+      "summary": "Edit Stream Deck profiles without the hardware.",
+      "description": "I decoded Elgato’s profile archives so nested folders, button states and plugin actions can be edited and exported, all inside the browser.",
+      "colors": {
+        "background": "#2a1a6e",
+        "accent": "#b7a4ff"
+      },
+      "stats": [],
+      "highlights": [
+        {
+          "title": "Reads the real archive format",
+          "text": "Pages, folders, button states and images are rebuilt from the exported profile, then written back out."
+        },
+        {
+          "title": "Remembers your work",
+          "text": "The workspace and imported plugins stay in the browser, so nothing is uploaded."
+        }
+      ],
+      "tech": ["React", "TypeScript", "Vite", "Tailwind CSS"],
+      "links": [
+        {
+          "label": "Open the app",
+          "url": "/online-elgato-streamdeck-editor/"
+        },
+        {
+          "label": "Source code",
+          "url": "https://github.com/KeyErrorFinn/online-elgato-streamdeck-editor"
+        }
+      ],
+      "images": [
+        {
+          "src": "stream-deck-editor.webp",
+          "alt": "A Stream Deck profile open in the browser editor",
+          "crop": "16 / 9"
+        }
+      ]
+    },
+    {
+      "id": "magcubic-launcher",
+      "name": "Magcubic HY320 Pro Launcher",
+      "shortName": "Magcubic Launcher",
+      "icon": "magcubic-launcher.webp",
+      "kind": "Projector home screen",
+      "platforms": ["Android TV"],
+      "summary": "A cleaner Home screen for my projector.",
+      "description": "Built on the open-source CleanYourTV launcher, with its own settings, night mode and seasonal themes. It’s listed in the CleanYourTV showcase.",
+      "colors": {
+        "background": "#0b3f57",
+        "accent": "#6fe3f2"
+      },
+      "github": {
+        "repo": "KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher",
+        "downloads": ["*HY320Pro-*.apk"]
+      },
+      "stats": [
+        {
+          "github": "downloads",
+          "label": "launcher downloads"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Two editions",
+          "text": "Basic keeps the manufacturer’s settings. Advanced adds a redesigned settings screen."
+        },
+        {
+          "title": "A way back",
+          "text": "The stock launcher stays installed, and the guides cover setup and recovery."
+        }
+      ],
+      "tech": ["Android", "Java", "Android TV"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher"
+        },
+        {
+          "label": "Downloads",
+          "url": "https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher/releases"
+        }
+      ],
+      "images": [
+        {
+          "src": "magcubic-launcher.webp",
+          "alt": "The launcher’s Home screen on the projector"
+        }
+      ]
+    },
+    {
+      "id": "screenshot-cropper",
+      "name": "RPUK Screenshot Cropper",
+      "shortName": "Screenshot Cropper",
+      "icon": "screenshot-cropper.webp",
+      "kind": "Desktop utility",
+      "platforms": ["Windows"],
+      "summary": "Crops whole batches of game screenshots at once.",
+      "description": "Watches a folder, crops every new screenshot the same way and files the results by date. Version 3 moved it from Electron to Tauri and Rust.",
+      "colors": {
+        "background": "#2b3442",
+        "accent": "#ccd6e4"
+      },
+      "github": {
+        "repo": "KeyErrorFinn/rpuk-screenshot-cropper",
+        "downloads": ["*.exe"]
+      },
+      "stats": [],
+      "highlights": [
+        {
+          "title": "Interrupted work can be recovered",
+          "text": "Each batch is staged before the originals are touched, with backups kept for undo."
+        },
+        {
+          "title": "The interface can’t touch your files",
+          "text": "Rust checks every path and handles all file access."
+        }
+      ],
+      "tech": ["Rust", "Tauri", "React"],
+      "links": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/KeyErrorFinn/rpuk-screenshot-cropper"
+        },
+        {
+          "label": "Downloads",
+          "url": "https://github.com/KeyErrorFinn/rpuk-screenshot-cropper/releases"
+        }
+      ],
+      "images": [
+        {
+          "src": "screenshot-cropper.webp",
+          "alt": "A batch of screenshots waiting to be cropped"
+        }
+      ],
+      "compactImage": {
+        "src": "screenshot-cropper-zoom.webp",
+        "alt": "A batch of screenshots waiting to be cropped"
+      }
+    },
+    {
+      "id": "wol-plus",
+      "name": "WoL Plus",
+      "icon": "wol-plus.webp",
+      "kind": "Alexa skill and PC companion",
+      "platforms": ["Alexa", "AWS", "Windows"],
+      "summary": "Turn your PC on and off by asking Alexa.",
+      "description": "A cloud service talks to a Windows companion over authenticated WebSockets, and recovers commands that get interrupted. In my own testing, commands take one to two seconds.",
+      "colors": {
+        "background": "#0a3a72",
+        "accent": "#7fbcff"
+      },
+      "inDevelopment": true,
+      "stats": [
+        {
+          "value": "1–2 s",
+          "label": "per command in my testing"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "One-time tickets",
+          "text": "Each connection opens with a ticket that works once."
+        },
+        {
+          "title": "Commands survive a dropped link",
+          "text": "Interrupted commands are recovered instead of lost."
+        }
+      ],
+      "tech": ["Python", "AWS Lambda", "DynamoDB", "Rust", "Tauri", "React"],
+      "links": [],
+      "images": [],
+      "quote": "“Alexa, turn on my PC”"
+    },
+    {
+      "id": "repquest",
+      "name": "RepQuest",
+      "icon": "repquest.webp",
+      "kind": "Workout RPG",
+      "platforms": ["Android"],
+      "summary": "An offline workout tracker that plays like a role-playing game.",
+      "description": "Quests, weekly bosses and a shop, all earned by training. It works fully offline on Android.",
+      "colors": {
+        "background": "#54161f",
+        "accent": "#ff9a8c"
+      },
+      "inDevelopment": true,
+      "stats": [],
+      "highlights": [
+        {
+          "title": "Rewards can’t be duplicated",
+          "text": "Each workout saves in the same transaction as its rewards."
+        }
+      ],
+      "tech": ["React", "TypeScript", "Tauri", "Rust", "SQLite"],
+      "links": [],
+      "images": []
+    }
+  ]
+}
