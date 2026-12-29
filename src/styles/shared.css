@@ -296,10 +296,50 @@ button {
   gap: 10px;
 }
 
+.phone-only {
+  display: none;
+}
+@media (max-width: 600px) {
+  .phone-only {
+    display: inline;
+  }
+  .wide-only {
+    display: none;
+  }
+}
+/* On one column the picture comes straight after the title, so it's on the first screen. */
+@media (max-width: 860px) {
+  .text {
+    display: contents;
+  }
+  /* Keeps the picture's shadow behind the words. */
+  .text > *,
+  .tile-foot {
+    position: relative;
+  }
+  .title,
+  .meta {
+    order: -2;
+  }
+  .media {
+    order: -1;
+  }
+}
+@media (max-width: 600px) {
+  .buttons .button {
+    flex: 1 1 auto;
+  }
+  .buttons .button:first-child:nth-last-child(n + 3) {
+    flex-basis: 100%;
+  }
+}
 @media (max-width: 700px) {
-  .tools,
-  .skills div {
+  .tools {
     grid-template-columns: minmax(0, 1fr);
+  }
+  .skills div {
+    grid-template-columns: 6.6em minmax(0, 1fr);
+    line-height: 1.4;
   }
 }
 @media (prefers-reduced-motion: reduce) {

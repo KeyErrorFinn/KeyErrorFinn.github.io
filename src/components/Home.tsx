@@ -1,7 +1,20 @@
 import { useCallback, useEffect, useRef, useState, type PointerEvent, type TouchEvent } from "react";
 import { projects, site } from "../lib/content.ts";
 import { useStats } from "../lib/useStats.ts";
-import { AboutText, Buttons, Highlights, Icon, Intro, LatestRelease, PrivateBadge, Skills, Stats, Tools, colours } from "./common.tsx";
+import {
+  AboutText,
+  Buttons,
+  Highlights,
+  Icon,
+  Intro,
+  LatestRelease,
+  PrivateBadge,
+  ProfileLink,
+  Skills,
+  Stats,
+  Tools,
+  colours,
+} from "./common.tsx";
 import { Lightbox, type Enlarged } from "./Lightbox.tsx";
 import { Media } from "./Media.tsx";
 
@@ -102,6 +115,11 @@ export function Home() {
     row.scrollTo({ left: button.offsetLeft - row.clientWidth / 2 + button.offsetWidth / 2 });
   }, [index]);
 
+  // Phones tint the bar around the page with this.
+  useEffect(() => {
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", current.colors.background);
+  }, [current]);
+
   const onPointer = (event: PointerEvent) => {
     clearTimeout(busyTimer.current);
     setBusy(true);
@@ -128,16 +146,22 @@ export function Home() {
             <h1>
               <strong>{site.name}</strong>
               <span>
-                {site.role}, {site.location}
+                {site.role}
+                <span className="wide-only">, {site.location}</span>
               </span>
             </h1>
             <a className="available" href="#about">
-              {site.availability}
+              <span>
+                {site.availability}
+                <span className="phone-only"> in {site.location}</span>
+              </span>
             </a>
             <nav>
-              <a href="#about">About</a>
-              <a href={site.links.github}>GitHub</a>
-              <a href={site.links.linkedin}>LinkedIn</a>
+              <a className="wide-only" href="#about">
+                About
+              </a>
+              <ProfileLink name="GitHub" url={site.links.github} />
+              <ProfileLink name="LinkedIn" url={site.links.linkedin} />
             </nav>
           </header>
 
@@ -179,7 +203,7 @@ export function Home() {
                     )}
                   </svg>
                 </span>
-                {playing ? "Pause" : "Play"}
+                <span className="autoplay-text">{playing ? "Pause" : "Play"}</span>
               </button>
             </div>
 

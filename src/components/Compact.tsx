@@ -48,7 +48,9 @@ export function Compact() {
           {site.name.toLowerCase()}
         </a>
         <nav>
-          <a href="#work">Projects</a>
+          <a className="wide-only" href="#work">
+            Projects
+          </a>
           <a href="#about">About</a>
           <a href={site.links.github}>GitHub</a>
           <a href={site.links.linkedin}>LinkedIn</a>
