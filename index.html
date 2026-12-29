@@ -3,190 +3,244 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Finnley's engineering portfolio, featuring full-stack applications, developer tooling, automation, desktop software, and AI-assisted systems.">
+  <title>Finnley | Software &amp; AI Engineer</title>
+  <meta name="description" content="Finnley is a software and AI engineer in London who builds full-stack apps, developer tools and desktop software. See Ocarina Journal, Crosswire and other projects.">
   <meta property="og:title" content="Finnley | Software &amp; AI Engineer">
-  <meta property="og:description" content="Full-stack applications, developer tooling, automation, and practical software built to solve real problems.">
+  <meta property="og:description" content="Full-stack apps, developer tools and desktop software, with the engineering behind each one.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://git.finnley.co.uk/">
-  <meta property="og:image" content="https://git.finnley.co.uk/assets/social-card.png?v=3">
+  <meta property="og:image" content="https://git.finnley.co.uk/assets/social-card.png?v=4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Finnley, Software and AI Engineer. Full-stack development, automation, and developer tooling.">
+  <meta property="og:image:alt" content="Finnley, software and AI engineer, beside screenshots of Crosswire and Ocarina Journal.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Finnley | Software &amp; AI Engineer">
-  <meta name="twitter:description" content="Full-stack applications, developer tooling, automation, and practical software built to solve real problems.">
-  <meta name="twitter:image" content="https://git.finnley.co.uk/assets/social-card.png?v=3">
-  <meta name="theme-color" content="#0d1117">
-  <title>Finnley | Software &amp; AI Engineer</title>
+  <meta name="twitter:description" content="Full-stack apps, developer tools and desktop software, with the engineering behind each one.">
+  <meta name="twitter:image" content="https://git.finnley.co.uk/assets/social-card.png?v=4">
+  <meta name="theme-color" content="#1b48d8">
   <link rel="canonical" href="https://git.finnley.co.uk/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
 
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Finnley, back to the top"><span aria-hidden="true">~/</span>finnley</a>
-    <nav aria-label="Main navigation">
-      <a href="#work">Projects</a>
-      <a href="#building">Now</a>
-      <a href="#about">About</a>
-      <a class="nav-external" href="https://github.com/KeyErrorFinn">GitHub <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
+  <div class="hero">
+    <header class="site-header wrap">
+      <a class="brand" href="#top" aria-label="Finnley, back to the top">Finnley</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="https://github.com/KeyErrorFinn">GitHub</a>
+        <a href="https://www.linkedin.com/in/finnley-hayward/">LinkedIn</a>
+      </nav>
+    </header>
+
+    <div class="hero-body wrap">
+      <div class="hero-copy">
+        <h1>I’m Finnley, a software and AI engineer in London.</h1>
+        <p>I build full-stack apps, developer tools and desktop software. My two newest open-source apps have been downloaded more than 1,600 times since late November.</p>
+        <div class="actions">
+          <a class="button solid" href="#work">See the work</a>
+          <a class="button" href="https://www.linkedin.com/in/finnley-hayward/">Message me on LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img class="art-window" src="assets/projects/crosswire-pc.webp" width="1600" height="993" alt="">
+        <img class="art-phone one" src="assets/projects/ocarina-journal.webp" width="450" height="1120" alt="">
+        <img class="art-phone two" src="assets/projects/crosswire-phone.webp" width="480" height="1032" alt="">
+      </div>
+    </div>
+  </div>
 
   <main id="content">
-    <section id="top" class="hero" aria-labelledby="intro-title">
-      <div class="hero-copy">
-        <p class="prompt"><span aria-hidden="true">$</span> whoami</p>
-        <h1 id="intro-title">Software &amp; AI Engineer who builds useful products.</h1>
-        <p class="intro">I build full-stack and AI-enabled products with Python, FastAPI, React, and TypeScript. My strongest work turns awkward workflows into reliable automation, developer tools, and desktop applications.</p>
-        <ul class="strength-list" aria-label="Core strengths">
-          <li>Full-stack delivery</li>
-          <li>Workflow automation</li>
-          <li>Developer tooling</li>
+    <div id="work">
+      <section class="feature ocarina" aria-labelledby="ocarina-title">
+        <div class="wrap feature-grid">
+          <div class="feature-copy">
+            <div class="title-row">
+              <img src="assets/icons/ocarina-journal.webp" width="72" height="72" alt="">
+              <h2 id="ocarina-title">Ocarina Journal</h2>
+            </div>
+            <p class="lead">An unofficial companion app for the Longshot PC version of Ocarina of Time. It follows your save and your live game, and shows the same journal on a phone or tablet beside you.</p>
+            <dl class="figures">
+              <div><dd>1,500+</dd><dt>package downloads</dt></div>
+              <div><dd>48</dd><dt>GitHub stars</dt></div>
+              <div><dd>15</dd><dt>releases in five weeks</dt></div>
+            </dl>
+            <div class="actions">
+              <a class="button solid" href="https://github.com/KeyErrorFinn/ocarina-journal#see-it-in-action">Watch the demo</a>
+              <a class="button" href="https://github.com/KeyErrorFinn/ocarina-journal">Source code</a>
+            </div>
+          </div>
+          <div class="phones">
+            <img src="assets/projects/ocarina-journal.webp" width="450" height="1120" alt="Today’s Journal, a timeline of the day’s play" loading="lazy" decoding="async">
+            <img src="assets/projects/ocarina-home.webp" width="450" height="960" alt="The home screen, with twelve illustrated tiles" loading="lazy" decoding="async">
+            <img src="assets/projects/ocarina-journey.webp" width="450" height="1120" alt="My Journey, showing medals and progress" loading="lazy" decoding="async">
+          </div>
+          <div class="notes">
+            <div>
+              <h3>It can’t change your game</h3>
+              <p>The game connection’s protocol has no write commands, and save files are only ever read.</p>
+            </div>
+            <div>
+              <h3>Phones have to earn access</h3>
+              <p>Pairing takes a QR code and a 4-digit code, with rate-limited attempts. Until then a device gets the pairing page and nothing else.</p>
+            </div>
+            <div>
+              <h3>Fixed when players needed it</h3>
+              <p>A game update broke live tracking. I shipped a fix in v1.5.2, and the player who reported it confirmed it worked.</p>
+            </div>
+          </div>
+          <p class="stack">Rust, Tauri, React, TypeScript. Built and packaged for Windows and Linux with GitHub Actions.</p>
+        </div>
+      </section>
+
+      <section class="feature crosswire" aria-labelledby="crosswire-title">
+        <div class="wrap feature-grid">
+          <div class="feature-copy">
+            <div class="title-row">
+              <img src="assets/icons/crosswire.webp" width="72" height="72" alt="">
+              <h2 id="crosswire-title">Crosswire</h2>
+            </div>
+            <p class="lead">One microphone, webcam and headset for all your PCs. Leave them plugged into one machine and use them on a second PC, inside a virtual machine, or swap in an Android phone.</p>
+            <div class="actions">
+              <a class="button solid" href="https://kef-crosswire.com/">Visit the website</a>
+              <a class="button" href="assets/projects/crosswire-walkthrough.mp4">22-second walkthrough</a>
+              <a class="button" href="https://github.com/KeyErrorFinn/crosswire">Source code</a>
+            </div>
+          </div>
+          <div class="window">
+            <img src="assets/projects/crosswire-pc.webp" width="1600" height="993" alt="Crosswire receiving sound, a microphone and a webcam from another PC, with the delay shown for each" loading="lazy" decoding="async">
+          </div>
+          <div class="path">
+            <h3>How a webcam reaches OBS on another PC</h3>
+            <ol>
+              <li><strong>Capture</strong><span>The camera on your gaming PC</span></li>
+              <li><strong>Encode</strong><span>H.264, on the graphics card when it can</span></li>
+              <li><strong>Send</strong><span>WebRTC, over your own network only</span></li>
+              <li><strong>Smooth</strong><span>A buffer that adapts to network jitter</span></li>
+              <li><strong>Appear</strong><span>A normal Windows camera in OBS, Teams or Zoom</span></li>
+            </ol>
+          </div>
+          <div class="notes">
+            <div>
+              <h3>Paired by PIN, then encrypted</h3>
+              <p>Both PCs prove they know a 6-digit PIN through a SPAKE2 key exchange. Five wrong guesses lock the listener.</p>
+            </div>
+            <div>
+              <h3>Adjusts to a bad network</h3>
+              <p>The webcam’s bit rate steps down when packets are lost and climbs back as the connection recovers.</p>
+            </div>
+            <div>
+              <h3>Reconnects by itself</h3>
+              <p>If the network drops or a PC sleeps, the app redials for about two minutes. Unplugged devices are retried too.</p>
+            </div>
+          </div>
+          <p class="stack">Rust, Tauri, WebRTC, Windows Media Foundation, Kotlin. Windows and Android. Screenshots show a simulated session.</p>
+        </div>
+      </section>
+
+      <section class="more wrap" aria-labelledby="more-title">
+        <h2 id="more-title">More things I’ve shipped</h2>
+        <div class="tiles">
+          <article class="tile ranger">
+            <a class="shot" href="https://git.finnley.co.uk/rpuk-park-ranger-bills/" tabindex="-1" aria-hidden="true"><img src="assets/projects/ranger-bills.webp" width="1280" height="889" alt="" loading="lazy" decoding="async"></a>
+            <div class="title-row"><img src="assets/icons/ranger-bills.webp" width="52" height="52" alt=""><h3>Park Ranger Bills Helper</h3></div>
+            <p><strong>Cut a four-hour billing job to about ten minutes.</strong> Ten people have used it to turn pasted game logs into bills, spreadsheet rows and ready-to-send messages for around 100 people at a time.</p>
+            <p class="stack">React, TypeScript, Vite, Sass</p>
+            <p class="links"><a href="https://git.finnley.co.uk/rpuk-park-ranger-bills/">Open the app</a><a href="https://github.com/KeyErrorFinn/rpuk-park-ranger-bills">Source code</a></p>
+          </article>
+
+          <article class="tile deck">
+            <a class="shot" href="https://git.finnley.co.uk/online-elgato-streamdeck-editor/" tabindex="-1" aria-hidden="true"><img src="assets/projects/stream-deck-editor.webp" width="1280" height="889" alt="" loading="lazy" decoding="async"></a>
+            <div class="title-row"><img src="assets/icons/stream-deck-editor.webp" width="52" height="52" alt=""><h3>Online Stream Deck Editor</h3></div>
+            <p><strong>Edit Stream Deck profiles without the hardware.</strong> I decoded Elgato’s profile archives so nested folders, button states and plugin actions can be edited and exported, all inside the browser.</p>
+            <p class="stack">React, TypeScript, Vite, Tailwind CSS</p>
+            <p class="links"><a href="https://git.finnley.co.uk/online-elgato-streamdeck-editor/">Open the app</a><a href="https://github.com/KeyErrorFinn/online-elgato-streamdeck-editor">Source code</a></p>
+          </article>
+
+          <article class="tile launcher">
+            <a class="shot" href="https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher" tabindex="-1" aria-hidden="true"><img src="assets/projects/magcubic-launcher.webp" width="1280" height="720" alt="" loading="lazy" decoding="async"></a>
+            <div class="title-row"><img src="assets/icons/magcubic-launcher.webp" width="52" height="52" alt=""><h3>Magcubic HY320 Pro Launcher</h3></div>
+            <p><strong>A cleaner Home screen for my projector.</strong> Built on the open-source CleanYourTV launcher, with its own settings, night mode and seasonal themes. It’s listed in the CleanYourTV showcase.</p>
+            <p class="stack">Android, Java, Android TV</p>
+            <p class="links"><a href="https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher">Source code</a><a href="https://github.com/KeyErrorFinn/cleanyourtv-magcubic-hy320pro-launcher/releases">Downloads</a></p>
+          </article>
+
+          <article class="tile cropper">
+            <a class="shot" href="https://github.com/KeyErrorFinn/rpuk-screenshot-cropper" tabindex="-1" aria-hidden="true"><img src="assets/projects/screenshot-cropper.webp" width="1280" height="800" alt="" loading="lazy" decoding="async"></a>
+            <div class="title-row"><img src="assets/icons/screenshot-cropper.webp" width="52" height="52" alt=""><h3>RPUK Screenshot Cropper</h3></div>
+            <p><strong>Crops whole batches of game screenshots at once.</strong> Each batch is staged before the originals are touched, so interrupted work can be recovered.</p>
+            <p class="stack">Rust, Tauri, React</p>
+            <p class="links"><a href="https://github.com/KeyErrorFinn/rpuk-screenshot-cropper">Source code</a><a href="https://github.com/KeyErrorFinn/rpuk-screenshot-cropper/releases">Downloads</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="next wrap" aria-labelledby="next-title">
+        <h2 id="next-title">In development</h2>
+        <div class="next-grid">
+          <article>
+            <img src="assets/icons/wol-plus.webp" width="72" height="72" alt="">
+            <div>
+              <h3>WoL Plus</h3>
+              <p>Turn your PC on and off by asking Alexa. A cloud service talks to a Windows companion over authenticated WebSockets, and recovers commands that get interrupted. In my own testing, commands take one to two seconds.</p>
+              <p class="stack">Python, AWS Lambda, DynamoDB, Rust, Tauri, React</p>
+            </div>
+          </article>
+          <article>
+            <img src="assets/icons/repquest.webp" width="72" height="72" alt="">
+            <div>
+              <h3>RepQuest</h3>
+              <p>An offline Android workout tracker that plays like a role-playing game, with quests, weekly bosses and a shop. Each workout saves in the same transaction as its rewards, so nothing is awarded twice.</p>
+              <p class="stack">React, TypeScript, Tauri, Rust, SQLite</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="small wrap" aria-labelledby="small-title">
+        <h2 id="small-title">Smaller tools and mods</h2>
+        <ul>
+          <li><a href="https://github.com/KeyErrorFinn/how-to-fish-quicksell-mod"><img src="assets/icons/quicksell.webp" width="48" height="48" alt="" loading="lazy"><span><strong>How to QuickSell</strong>A Unity mod that sells eligible items and protects quest items</span></a></li>
+          <li><a href="https://github.com/KeyErrorFinn/how-to-fish-karambit-mod"><img src="assets/icons/karambit.webp" width="48" height="48" alt="" loading="lazy"><span><strong>How to Karambit</strong>A Unity mod with a new model, skins and custom controls</span></a></li>
+          <li><a href="https://github.com/KeyErrorFinn/rpuk-me-command-visualiser"><img src="assets/icons/me-visualiser.webp" width="48" height="48" alt="" loading="lazy"><span><strong>ME Command Visualiser</strong>Compose and preview formatted in-game text</span></a></li>
+          <li><a href="https://github.com/KeyErrorFinn/aldi-schedule-to-google-calendar"><img src="assets/icons/aldi-calendar.webp" width="48" height="48" alt="" loading="lazy"><span><strong>Aldi Schedule to Google Calendar</strong>Reads shift screenshots and adds them to a calendar</span></a></li>
         </ul>
-        <div class="actions">
-          <a class="button primary" href="#work">View projects</a>
-          <a class="button" href="https://github.com/KeyErrorFinn">GitHub</a>
-          <a class="button" href="https://www.linkedin.com/in/finnley-hayward/">LinkedIn</a>
+      </section>
+    </div>
+
+    <section id="about" class="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <h2 id="about-title">About me</h2>
+          <p>By day I’m a Software &amp; AI Engineer. I build web applications that use AI, make tools for other developers, and sort out deployment and configuration problems across Azure and GitLab CI.</p>
+          <p>My own projects turn repetitive or awkward problems into focused software. They’ve taken me into profile archive formats, virtual cameras, Unity internals and a projector’s Home screen. I learn unfamiliar systems by checking how they really behave, and I write down what has and hasn’t been tested.</p>
         </div>
-      </div>
-
-      <aside class="terminal" aria-label="Engineering profile summary">
-        <div class="terminal-bar">
-          <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
-          <span>profile.ts</span>
-        </div>
-        <pre><code><span class="syntax-keyword">const</span> engineer = {
-  focus: [
-    <span class="syntax-string">"full-stack"</span>,
-    <span class="syntax-string">"AI integration"</span>,
-    <span class="syntax-string">"automation"</span>
-  ],
-  languages: [<span class="syntax-string">"Python"</span>, <span class="syntax-string">"TypeScript"</span>],
-  buildsFor: [<span class="syntax-string">"web"</span>, <span class="syntax-string">"desktop"</span>, <span class="syntax-string">"mobile"</span>],
-  location: <span class="syntax-string">"London / hybrid"</span>
-};</code></pre>
-        <div class="terminal-status"><span></span> Open to permanent roles</div>
-      </aside>
-    </section>
-
-    <section class="stack-strip" aria-label="Technologies I work with">
-      <span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Azure</span><span>GitLab CI</span><span>Electron</span><span>Tauri</span>
-    </section>
-
-    <section id="work" class="section" aria-labelledby="work-title">
-      <div class="section-header">
-        <div><p class="section-index">01 / Selected projects</p><h2 id="work-title">Recent work</h2></div>
-        <p>A selection of applications and tools, with the engineering decisions that made each one interesting.</p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card">
-          <a class="project-media" href="https://github.com/KeyErrorFinn/ocarina-journal#see-it-in-action" aria-label="Watch the Ocarina Journal demo">
-            <img src="https://raw.githubusercontent.com/KeyErrorFinn/ocarina-journal/v1.5.4/assets/screenshots/journal.png" alt="Ocarina Journal gameplay timeline with demonstration data" decoding="async">
-          </a>
-          <div class="project-content">
-            <div class="project-meta"><span>Open-source desktop app</span><span>01</span></div>
-            <h3>Ocarina Journal</h3>
-            <p>An unofficial companion for the Longshot PC version of Ocarina of Time. It tracks progress through a read-only game connection and mirrors the journal to a paired phone or tablet. Windows and Linux packages reached <strong>1,250 downloads in under a month</strong>.</p>
-            <ul class="tags" aria-label="Technologies"><li>Rust</li><li>Tauri</li><li>React</li><li>TypeScript</li><li>GitHub Actions</li></ul>
-            <div class="project-links"><a href="https://github.com/KeyErrorFinn/ocarina-journal#see-it-in-action">Watch demo</a><a href="https://github.com/KeyErrorFinn/ocarina-journal">Source repository</a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a class="project-media" href="assets/projects/crosswire-walkthrough.mp4" aria-label="Watch the Crosswire setup walkthrough">
-            <img src="assets/projects/crosswire.png" alt="A simulated Crosswire session with a remote webcam and a microphone in use by OBS" loading="lazy" decoding="async">
-          </a>
-          <div class="project-content">
-            <div class="project-meta"><span>Real-time media</span><span>02</span></div>
-            <h3>Crosswire</h3>
-            <p>Leave your webcam and microphone on your gaming PC and use them in OBS on a second PC. Crosswire streams over the local network, exposes the webcam as a native Windows camera and reconnects after interruptions.</p>
-            <ul class="tags" aria-label="Technologies"><li>Rust</li><li>Tauri</li><li>WebRTC</li><li>Windows</li><li>Android</li></ul>
-            <div class="project-links"><a href="assets/projects/crosswire-walkthrough.mp4">Watch walkthrough</a><a href="https://kef-crosswire.com/">Project website</a><a href="https://github.com/KeyErrorFinn/crosswire">Source repository</a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a class="project-media" href="https://git.finnley.co.uk/online-elgato-streamdeck-editor/" aria-label="Try the Online Stream Deck Editor">
-            <img src="assets/projects/stream-deck-editor.jpg?v=2" alt="A Stream Deck profile open in the browser-based editor" loading="lazy" decoding="async">
-          </a>
-          <div class="project-content">
-            <div class="project-meta"><span>Browser application</span><span>03</span></div>
-            <h3>Online Stream Deck Editor</h3>
-            <p>Inspect, edit, and export Stream Deck profiles without a physical device. Handles archive extraction, nested folders, grid sizes, plugin actions, and local workspace persistence entirely in the browser.</p>
-            <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Archives</li></ul>
-            <div class="project-links"><a href="https://git.finnley.co.uk/online-elgato-streamdeck-editor/">Live demo</a><a href="https://github.com/KeyErrorFinn/online-elgato-streamdeck-editor">Source repository</a></div>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a class="project-media" href="https://git.finnley.co.uk/rpuk-park-ranger-bills/" aria-label="Open the Park Ranger Bills Helper">
-            <img src="assets/projects/ranger-bills.jpg?v=2" alt="The Park Ranger Bills Helper showing parsed weekly billing information" loading="lazy" decoding="async">
-          </a>
-          <div class="project-content">
-            <div class="project-meta"><span>Workflow automation</span><span>04</span></div>
-            <h3>Park Ranger Bills Helper</h3>
-            <p>Transforms game logs and spreadsheet rows into weekly bills, contact lists, and ready-to-review messages. Deterministic parsing replaced a long and error-prone manual process.</p>
-            <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Sass</li></ul>
-            <div class="project-links"><a href="https://git.finnley.co.uk/rpuk-park-ranger-bills/">Live demo</a><a href="https://github.com/KeyErrorFinn/rpuk-park-ranger-bills">Source repository</a></div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="building" class="section" aria-labelledby="building-title">
-      <div class="section-header">
-        <div><p class="section-index">02 / In progress</p><h2 id="building-title">Currently building</h2></div>
-        <p>Private projects in active development. These use compact technical summaries until public screenshots and releases are ready.</p>
-      </div>
-
-      <div class="building-grid">
-        <article class="building-card">
-          <div class="building-heading"><span class="status"><i aria-hidden="true"></i> Active</span><span class="project-type">Android application</span></div>
-          <h3>RepQuest</h3>
-          <p>An offline workout tracker that turns training into a lightweight role-playing game with routines, quests, progression, achievements, cosmetics, and programmes.</p>
-          <dl class="technical-list">
-            <div><dt>Interface</dt><dd>React, TypeScript</dd></div><div><dt>Native layer</dt><dd>Tauri, Rust</dd></div><div><dt>Storage</dt><dd>SQLite</dd></div>
-          </dl>
-        </article>
-
-        <article class="building-card">
-          <div class="building-heading"><span class="status"><i aria-hidden="true"></i> Active</span><span class="project-type">Cloud and desktop</span></div>
-          <h3>WoL Plus</h3>
-          <p>An Alexa Smart Home skill and Windows companion for securely waking, monitoring, and shutting down registered computers from anywhere.</p>
-          <dl class="technical-list">
-            <div><dt>Cloud</dt><dd>AWS, SST, Python</dd></div><div><dt>Desktop</dt><dd>Tauri, Rust, React</dd></div><div><dt>Reliability</dt><dd>Presence, recovery, monitoring</dd></div>
-          </dl>
-        </article>
-      </div>
-    </section>
-
-    <section class="section compact-section" aria-labelledby="more-title">
-      <div class="section-header"><div><p class="section-index">03 / More repositories</p><h2 id="more-title">Other work</h2></div></div>
-      <div class="repo-list">
-        <a href="https://github.com/KeyErrorFinn/rpuk-screenshot-cropper"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>RPUK Screenshot Cropper</strong><small>Batch image cropping and organisation with Electron</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://github.com/KeyErrorFinn/how-to-fish-quicksell-mod"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>How to QuickSell</strong><small>Unity mod for selling eligible inventory items</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://github.com/KeyErrorFinn/how-to-fish-karambit-mod"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>How to Karambit</strong><small>Unity asset replacement and configuration</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://github.com/KeyErrorFinn/rpuk-me-command-visualiser"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>ME Command Visualiser</strong><small>Interactive interface prototyping</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
-        <a href="https://github.com/KeyErrorFinn/mthree-order-book-project"><span class="repo-icon" aria-hidden="true">◇</span><span><strong>Order Book</strong><small>Collaborative Python and database project</small></span><span class="repo-arrow" aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section id="about" class="section about" aria-labelledby="about-title">
-      <div><p class="section-index">04 / About</p><h2 id="about-title">I like understanding how systems fit together.</h2></div>
-      <div class="about-copy">
-        <p>I work as a Software &amp; AI Engineer, building web applications that use AI, creating tools for other developers, and solving deployment and configuration problems across Azure and GitLab CI.</p>
-        <p>Personal projects have taken me through browser archive formats, Electron process boundaries, native mobile storage, cloud-connected desktop agents, Unity internals, OCR, and image processing.</p>
-        <p>I am open to permanent software engineering, full-stack, AI engineering, and automation-focused opportunities in London or hybrid roles.</p>
-        <div class="about-links"><a href="https://github.com/KeyErrorFinn">All repositories <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/finnley-hayward/">LinkedIn <span aria-hidden="true">↗</span></a></div>
+        <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, Rust, SQL, C#</dd></div>
+          <div><dt>Web</dt><dd>React, FastAPI, Vite, REST APIs, WebSockets</dd></div>
+          <div><dt>AI</dt><dd>Azure OpenAI, prompt engineering, model evaluation</dd></div>
+          <div><dt>Desktop and mobile</dt><dd>Tauri, Electron, Android, SQLite</dd></div>
+          <div><dt>Cloud and delivery</dt><dd>Azure, AWS Lambda, DynamoDB, GitLab CI, GitHub Actions</dd></div>
+          <div><dt>Testing</dt><dd>pytest, Playwright, Vitest</dd></div>
+        </dl>
       </div>
     </section>
   </main>
 
-  <footer><p><span aria-hidden="true">&lt;/&gt;</span> Built by Finnley</p><p><a href="#top">Back to top</a></p></footer>
+  <footer>
+    <div class="wrap">
+      <h2>Hiring? I’d like to hear about it.</h2>
+      <p>I’m open to permanent software, full-stack, AI and automation roles, in London or hybrid.</p>
+      <div class="actions">
+        <a class="button solid" href="https://www.linkedin.com/in/finnley-hayward/">Message me on LinkedIn</a>
+        <a class="button" href="https://github.com/KeyErrorFinn">See all my code on GitHub</a>
+      </div>
+      <p class="fine">Ocarina Journal and Crosswire figures come from GitHub, 29 December 2026, and include updates and repeat downloads. Ocarina Journal is not affiliated with Nintendo. <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
 </body>
 </html>

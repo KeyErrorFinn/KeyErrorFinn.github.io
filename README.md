@@ -12,15 +12,12 @@ The source for [git.finnley.co.uk](https://git.finnley.co.uk/), a responsive por
 
 ## What it includes
 
-- Professional positioning as a Software & AI Engineer.
-- Compact project case studies covering browser, desktop, automation, and C# work.
-- A restrained programmer-focused visual system using editor panels, monospace details, and code syntax colours.
-- Screenshot cards and code-based previews so projects remain consistent even when no product image is available.
-- Technical summaries for RepQuest and WoL Plus while they remain in development.
-- Direct links to public source code and live applications where available.
-- Quick link to LinkedIn from the hero and About sections.
-- Project screenshots and social-preview artwork stored with the site rather than loaded from third-party hosts.
-- Responsive, accessible HTML and CSS with no client-side framework.
+- An opening section that introduces me with real product screenshots.
+- Full-width sections for Ocarina Journal and Crosswire, each in its own colours, with the engineering decisions behind them.
+- Cards for other shipped projects, then work in development, smaller tools, an About section and a skills list.
+- Each project's own icon beside its name.
+- Light and dark themes that follow the visitor's system setting.
+- Responsive, accessible HTML and CSS with no JavaScript or framework. Screenshots, icons and the typeface are all stored with the site.
 
 ## Local preview
 
@@ -36,15 +33,17 @@ GitHub Pages serves `index.html` and `styles.css` directly from the configured p
 
 ## Files
 
-- `index.html`, semantic page structure, project case studies, and social metadata.
-- `styles.css`, responsive editor-inspired layout and visual design.
-- `assets/projects/`, locally hosted project screenshots.
+- `index.html`, page structure, project write-ups, and social metadata.
+- `styles.css`, layout, themes, and project colours.
+- `assets/projects/`, project screenshots and the Crosswire walkthrough.
+- `assets/icons/`, project icons.
+- `assets/fonts/`, Schibsted Grotesk, under the SIL Open Font License.
 - `assets/social-card.png`, the sharing preview used by social platforms.
 - `assets/favicon.svg`, the browser icon.
 - `CNAME`, custom GitHub Pages domain.
 
 ## Updating the portfolio
 
-When adding a featured project, keep its summary focused on the problem, implementation, and result. Link to a detailed repository README rather than duplicating setup instructions here.
+When adding a featured project, keep its summary focused on the problem, implementation, and result. Link to a detailed repository README rather than duplicating setup instructions here. Download and star counts are written into the page by hand, so update them and the date in the footer together.
 
 No project-level licence is currently included.
